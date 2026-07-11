@@ -1,0 +1,130 @@
+# import mysql.connector
+# mydb = mysql.connector.connect(host="localhost",username="root",password="Numa@1234",database='java_db', port="3306",charset="utf8") 
+# print(mydb.connection_id)
+# db_cursor = mydb.cursor() 
+# print("Db connection is established")
+
+# # #create table: 
+# # q2 = 'create table book (bookid int(4),name varchar(25),author varchar(25))' 
+# # db_cursor.execute(q2)
+# # print("table book created")
+# #creating new table
+# # car = 'create table bike(bikeno int(8), bikename varchar(20),licenseno int(50))'
+# # db_cursor.execute(car)
+# #print("table car created")
+# # q3 = 'alter table bike add column biketype varchar(20)'
+# # db_cursor.execute(q3)
+# # q4 = 'select biketype from bike'
+# # db_cursor.execute(q4)
+# # q5 = "insert into bike(bikeno,bikename,licenseno,biketype) values(%s,%s,%s,%s) "
+# # bike = (123,"ABCD",5678,"XT")
+# # db_cursor.execute("insert into bike(bikeno,bikename,licenseno,biketype) values(%s,%s,%s,%s)",(123,"ABCD",5678,"XT") 
+
+# # )
+# # mydb.commit() 
+
+#  #Define the SELECT query
+# query = "SELECT * FROM bike"  
+#  # Replace your_table with the actual table name # Execute the query 
+# db_cursor.execute(query) 
+#  # # Fetch all rows 
+# rows = db_cursor.fetchall() 
+#  # # Display the results 
+# for row in rows:
+#     print(row) 
+    
+import mysql.connector
+db =mysql.connector.connect(host="localhost",username="root",password="Numa@1234",database='operations_db',port='3306',charset="utf8")
+print(db.connection_id)
+db_cursor = db.cursor()
+print("DB connection is successfully estd")
+#Create a table
+# q1 = 'create table student (student_id INT(15), student_course VARCHAR(20), student_name VARCHAR(50),student_mentor VARCHAR(20))'
+# db_cursor.execute(q1)
+# print("Student table created")
+#Alter a table
+#q2 = 'alter table student add column studentbatch INT'
+#db_cursor.execute(q2)
+#insert values in table
+# db_cursor.execute('insert into student(student_id,student_course,student_name,student_mentor,studentbatch) values(%s,%s,%s,%s,%s)',(1609,"AIML","Numa","XYZ",14))
+# db.commit()
+# db_cursor.execute('insert into student(student_id,student_course,student_name,student_mentor,studentbatch) values(%s,%s,%s,%s,%s)',(16010,"AIML","Manha","ABC",19))
+# db.commit()
+# db_cursor.execute('insert into student(student_id,student_course,student_name,student_mentor,studentbatch) values(%s,%s,%s,%s,%s)',(16011,"CSE","Sarah","DEC",19))
+# db_cursor.execute('insert into student(student_id,student_course,student_name,student_mentor,studentbatch) values(%s,%s,%s,%s,%s)',(16020,"AIML","JB","LMC",15))
+# db.commit()
+# q3='alter table student add column studentany varchar(20)'
+# db_cursor.execute(q3) 
+#update the table
+# q4 = 'update student set studentbatch = 15'
+# db_cursor.execute(q4)
+# db.commit()
+# # Reading
+# q10 = 'select * from student' 
+# db_cursor.execute(q10)
+# rows = db_cursor.fetchall()
+
+# for row in rows:
+#   print(row)
+
+# q8='alter table student add column studentrandom INT(20)'
+# db_cursor.execute(q8)
+
+# q9='alter table student add column studentsess varchar(20)'
+# db_cursor.execute(q9)
+# #METHODS IN PYTHON
+# def fetch_data_by_id(id):
+#     try:
+#         q5 = "SELECT * FROM student WHERE student_id = %s "
+#         db_cursor.execute(q5,(id,))
+#         row = db_cursor.fetchone()
+#         if row:
+#             print("Fetched Data:", row)
+#         else:
+#             print("No data found for ID:", id)
+            
+#     except mysql.connector.Error as err:
+#         print(f"error: {err}")
+        
+# fetch_data_by_id(1609)
+# student_id = int(input("Enter the student ID to delete: "))
+# # delete_data_by_id(student_id)
+
+# #Delete data by id
+# def delete_data_by_id(id):
+#     try:
+#         query = "Delete FROM student WHERE student_id = %s"
+#         db_cursor.execute(query,(id,))
+#         db.commit()
+#         #print(f"Row w ID{id} deleted successfully.")
+#         if db_cursor.rowcount > 0:
+#             print(f"Row with ID {id} deleted successfully.")
+#         else:
+#             print(f"No row found with ID {id}.")
+#     except mysql.connector.Error as err:
+#         db.rollback()
+#         print(f"Error: {err}")
+        
+#     finally:
+#         db_cursor.close()
+#         db.close()
+        
+# delete_data_by_id(1601)  # but i didnt have an id 1600?
+
+
+# #Update by id
+# def update_by_id(id):
+#     try:
+#         query = "Update student set student_course = %s WHERE student_id = %s "
+#         student_course = "CSD"
+#         db_cursor.execute(query,(student_course, id))
+#         db.commit()
+#         print(f"Data w ID {id} updated successfully.")
+#     except mysql.connector.Error as err:
+#         db.rollback()
+#         print(f"Error: {err}")
+#     finally:
+#         db_cursor.close()
+#         db.close()
+        
+# update_by_id(1609)

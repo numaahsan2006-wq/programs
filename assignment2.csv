@@ -1,0 +1,24 @@
+patient_name,patient_id,patient_history,patient_allergies,patient_disabilities,patient_age
+Numa,8990,tachycardia,penicillin,no,30
+John,8996,brain stroke,amoxcillin,paralysis(left),30
+Dory,7690,heart attacks,no,no,30
+Aisha,9012,diabetes,insulin,no,45
+Rahul,9013,hypertension,sulfa drugs,no,52
+Emma,9014,asthma,dust,no,27
+Michael,9015,migraine,ibuprofen,no,34
+Sophia,9016,arthritis,aspirin,no,61
+Daniel,9017,kidney stones,penicillin,no,39
+Olivia,9018,epilepsy,carbamazepine,no,24
+Liam,9019,anemia,no,no,29
+Noah,9020,thyroid disorder,iodine,no,41
+Isabella,9021,pneumonia,cephalosporins,no,37
+James,9022,high cholesterol,shellfish,no,56
+Mia,9023,fractured leg,no,walking aid,22
+Benjamin,9024,chronic bronchitis,smoke,no,48
+Charlotte,9025,ulcer,NSAIDs,no,33
+William,9026,COPD,latex,no,67
+Amelia,9027,liver disease,alcohol,no,50
+Lucas,9028,appendicitis,no,no,19
+Harper,9029,osteoporosis,calcium supplements,no,70
+Henry,9030,COVID-19,azithromycin,no,36
+Evelyn,9031,depression,fluoxetine,hearing impairment,44
